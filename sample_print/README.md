@@ -2,6 +2,21 @@
 
 Three Bambu Studio projects for a Bambu Lab P2S, 0.4 mm nozzle, Bambu PLA Basic, Cool Plate.
 
+## Base logs and extender plates
+
+`base_logs_<set>_p2s.3mf` (one per log set: `smooth`, `flat_end_round`, `flat_end_octagonal`, `ball_end_round`) prints every base-log piece of that set on one plate: the 3-notch base log, the tongue half beside the base-log extender, the groove half and the 2-notch base log. That is 5 parts, all flat side down as in the STLs, with no supports. A single plate cannot hold two sets, since the pieces total 663 mm of length per set.
+
+Rows run from the back of the bed to the front: 3-notch base log; tongue half and extender; groove half; 2-notch base log. The settings are those of the dovetail splice sample above. Bambu Studio's CLI estimates:
+
+| Set | Time | Filament |
+|---|---|---|
+| Smooth | 1 h 17 min | 53 g |
+| Flat-End-Round | 1 h 25 min | 54 g |
+| Flat-End-Octagonal | 1 h 23 min | 55 g |
+| Ball-End-Round | 1 h 23 min | 53 g |
+
+The plates have been sliced but not printed. `make_base_log_plate.mjs` regenerates them from the STLs: `node sample_print/make_base_log_plate.mjs smooth "" out.3mf` (suffix `_oct` or `_rounded` for the other two sets).
+
 ## Dovetail splice sample
 
 `dovetail_p2s.3mf` prints every dovetail piece: the tongue half and groove half of the two-piece `log_4insert_10-5_8`, and the `log_extender_1insert_3`, from each of the four log sets. That is 12 parts on one plate, all lying on their flats as in the STLs. `dovetail_p2s_Dovetail pieces.gcode.3mf` is the same plate already sliced, ready to send to the printer.
