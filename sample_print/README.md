@@ -17,6 +17,12 @@ Rows run from the back of the bed to the front: 3-notch base log; tongue half an
 
 The plates have been sliced but not printed. `make_base_log_plate.mjs` regenerates them from the STLs: `node sample_print/make_base_log_plate.mjs smooth "" out.3mf` (suffix `_oct` or `_rounded` for the other two sets).
 
+## Base-log extension plate
+
+`base_log_extension_p2s.3mf` is the dovetail splice sample made with base logs: the base-log tongue half, base-log extender and base-log groove half from each of the four log sets, 12 parts on one plate, flat side down, laid out exactly like the dovetail plate. Same settings. Bambu Studio's CLI estimates about 2 h 56 min and about 116 g. Sliced, not printed.
+
+![Plate preview](base_log_extension_preview.png)
+
 ## Dovetail splice sample
 
 `dovetail_p2s.3mf` prints every dovetail piece: the tongue half and groove half of the two-piece `log_4insert_10-5_8`, and the `log_extender_1insert_3`, from each of the four log sets. That is 12 parts on one plate, all lying on their flats as in the STLs. `dovetail_p2s_Dovetail pieces.gcode.3mf` is the same plate already sliced, ready to send to the printer.
