@@ -190,7 +190,7 @@ Every part was re-rendered and its dimensions compared with [the spec](PARTS_SPE
 Everything else agrees with the spec within its stated confidence. Known differences that were kept:
 
 - **End shoulders are mixed.** The 1 1/2 and 4 1/2 in logs and the base logs use 3/8 in; the 1 5/8, 7 5/8 and 10 5/8 in logs use 7/16 in. Both appear in the spec, and each length follows the measured pieces.
-- **Base-log height** is 3/8 in: a log split exactly in half along its axis, as in the original toy, so two base logs flat to flat make one whole log. An earlier reading of the photos gave about 0.53 in and the base log was made 9/16 in, with its flat at the bottom-notch floor; a closer look at the photos linked in `PARTS_SPEC.md` shows half logs. Lying flat side down, a base log has its axis on the table, so the logs of the first side-wall course reach the table too and all four walls stand on it. Under each notch 3/16 in (4.8 mm) of the base log is left.
+- **Base-log height** is 3/8 in: a log split exactly in half along its axis, as in the original toy, so two base logs flat to flat make one whole log. An earlier reading of the photos gave about 0.53 in and the base log was made 9/16 in, with its flat at the bottom-notch floor; a closer look at the photos linked in `PARTS_SPEC.md` shows half logs. Lying flat side down, a base log has its axis on the table, so the logs of the first side-wall course reach the table too and all four walls stand on it. Under each notch 3/16 in (4.8 mm) of the base log is left. This rule is for the full-size sets only; it does not apply to the separate 1/3-size set.
 - **Width across the notch faces.** The spec's 11/16 in (low confidence, from one compatible build) is not used. Logs stay 3/4 in round and are 18.25 mm wide where they sit in a notch.
 - **Two logs were dropped** because their shoulders don't follow the length rule: the 4 3/4 in rounded-end log (its ends live on in the ball-end set) and the 6 in 2-insert log.
 - **The 1 1/2 in "hex" log was dropped** because it duplicates the round 1 1/2 in log: same length, same notch, same job. The Flat-End-Octagonal set gives octagonal logs of every length instead.
@@ -283,6 +283,7 @@ Slicer settings and step-by-step instructions are in the [README](README.md#how-
 
 - **Lying down.** Round logs and the beveled end lie on a 0.4 mm flat with their notches facing sideways, so nothing overhangs and no supports are needed.
 - **Standing logs were tried and dropped.** Printing round logs on end saves bed space, but the notch walls then need support. Built-in break-away support combs did not remove cleanly, and slicer supports cost notch quality. The test plate is in [sample_print/](sample_print/README.md).
+- **Notch walls stay square, and logs get no trims beyond the two printing flats.** This was decided on 2026-11-11, when 45° sloped notch walls and extra flat spots on the sides of standing logs were rejected as untrue to the original toy.
 - **Solid logs** print standing. The end on the bed has rings too; they are shallow enough to close over in the second layer.
 - **Wood grain** needs no supports. Finer layers (0.12 to 0.16 mm) show the grain on top of the logs better. Textured log STLs are 1 to 2.5 MB each.
 - **Chimney:** the STL is upside down, open top on the bed and V facing up.
